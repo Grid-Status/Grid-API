@@ -1,0 +1,18 @@
+# Build & output directories
+dist/
+build/
+out/
+.next/
+coverage/
+
+# Lockfiles & package artifacts
+bun.lock
+bun.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Minified & generated files
+*.min.js
+*.min.css
+*.tsbuildinfo
